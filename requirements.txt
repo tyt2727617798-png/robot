@@ -1,0 +1,3 @@
+# K230 board-side Python script. No host-side pip packages are required.
+# libs.*, media.* and machine are provided by the compatible board runtime.
+# The RA firmware uses Renesas FSP 6.5.0 and FreeRTOS (see README.md).
